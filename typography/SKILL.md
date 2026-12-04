@@ -3,7 +3,7 @@ name: typography
 description: Apply consistent, readable, accessible typography to frontend interfaces. Use when creating or reviewing text styles, type scales, headings, body copy, labels, responsive typography, or design tokens in HTML, CSS, and React projects.
 license: MIT
 metadata:
-  author: Your Name
+  author: Syed Bilal Ahmed Shah
 ---
 
 # Typography Agent Skill
